@@ -1,0 +1,111 @@
+<mxfile host="Electron">
+  <diagram name="Halaman-1" id="xAFhZ9l5DHsiXKOJACo_">
+    <mxGraphModel dx="1212" dy="731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="node1" parent="1" style="verticalAlign=top;align=center;spacingTop=12;fillColor=#dae8fc;strokeColor=#6c8ebf;shape=cube;size=14;direction=south;fontStyle=0;html=1;boundedLbl=1;dashed=0;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;Perangkat Pengguna&lt;/b&gt;" vertex="1">
+          <mxGeometry height="340" width="270" x="20" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="art1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;size=14;fontSize=11;align=center;verticalAlign=middle;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Antarmuka Hasil Studi" vertex="1">
+          <mxGeometry height="60" width="160" x="80" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="comp1" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;fontSize=11;spacingRight=20;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Antarmuka Hasil Studi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="170" x="75" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="comp1_icon" parent="comp1" style="shape=module;jettyWidth=6;jettyHeight=3;fillColor=#ffffff;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="22" width="20" x="142" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="man1" edge="1" parent="1" source="art1" style="endArrow=open;endSize=10;dashed=1;html=1;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="comp1" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="0.1" y="35" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep1" edge="1" parent="1" source="art1" style="endArrow=open;endSize=10;dashed=1;html=1;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.321;entryY=1.006;entryDx=0;entryDy=0;entryPerimeter=0;" target="node1" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" y="-12" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="40" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_n1" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=9.5;" value="Artifact antarmuka ditempatkan pada perangkat pemakai. Penempatan ini keputusan desain contoh; dokumen tidak menetapkan perangkatnya." vertex="1">
+          <mxGeometry height="60" width="200" x="60" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="node2" parent="1" style="verticalAlign=top;align=center;spacingTop=12;fillColor=#dae8fc;strokeColor=#6c8ebf;shape=cube;size=14;direction=south;fontStyle=0;html=1;boundedLbl=1;dashed=0;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;Server Aplikasi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="590" width="320" x="400" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="exec_env" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#666666;verticalAlign=top;spacingTop=8;fontSize=10;" value="&lt;b&gt;&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;Lingkungan Eksekusi Aplikasi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="500" width="260" x="425" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="art2" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;size=14;fontSize=11;align=center;verticalAlign=middle;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Layanan Nilai" vertex="1">
+          <mxGeometry height="55" width="160" x="485" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="comp2" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;fontSize=11;spacingRight=20;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Nilai&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="170" x="480" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="comp2_icon" parent="comp2" style="shape=module;jettyWidth=6;jettyHeight=3;fillColor=#ffffff;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="22" width="20" x="142" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="man2" edge="1" parent="1" source="art2" style="endArrow=open;endSize=10;dashed=1;html=1;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="comp2" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="0.1" y="35" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep2" edge="1" parent="1" source="art2" style="endArrow=open;endSize=10;dashed=1;html=1;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.008;entryY=0.194;entryDx=0;entryDy=0;entryPerimeter=0;" target="exec_env" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" y="-12" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="425" y="237" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="art3" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;size=14;fontSize=11;align=center;verticalAlign=middle;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Layanan Mahasiswa" vertex="1">
+          <mxGeometry height="55" width="160" x="485" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="comp3" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;fontSize=11;spacingRight=20;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Mahasiswa&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="170" x="480" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="comp3_icon" parent="comp3" style="shape=module;jettyWidth=6;jettyHeight=3;fillColor=#ffffff;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="22" width="20" x="142" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="man3" edge="1" parent="1" source="art3" style="endArrow=open;endSize=10;dashed=1;html=1;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="comp3" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="0.1" y="35" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep3" edge="1" parent="1" source="art3" style="endArrow=open;endSize=10;dashed=1;html=1;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.014;entryY=0.594;entryDx=0;entryDy=0;entryPerimeter=0;" target="exec_env" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" y="-12" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="425" y="397" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="node3" parent="1" style="verticalAlign=top;align=center;spacingTop=12;fillColor=#dae8fc;strokeColor=#6c8ebf;shape=cube;size=14;direction=south;fontStyle=0;html=1;boundedLbl=1;dashed=0;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;Server Basis Data&lt;/b&gt;" vertex="1">
+          <mxGeometry height="340" width="260" x="820" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="art4" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;size=14;fontSize=10.5;align=center;verticalAlign=middle;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Basis Data SIA&lt;br&gt;(contoh keputusan desain)" vertex="1">
+          <mxGeometry height="65" width="160" x="880" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="dep4" edge="1" parent="1" source="art4" style="endArrow=open;endSize=10;dashed=1;html=1;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.332;entryY=1.01;entryDx=0;entryDy=0;entryPerimeter=0;" target="node3" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" y="-12" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="840" y="242" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_n3" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=9.5;" value="Node dan artifact basis data adalah contoh keputusan desain. Dokumen tidak menetapkan penyimpanan persisten, sehingga artifact ini tidak memanifestasikan komponen Pertemuan 9 dan node ini tidak wajib digambar." vertex="1">
+          <mxGeometry height="90" width="205" x="847.5" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="comm1" edge="1" parent="1" source="node1" style="endArrow=none;html=1;strokeWidth=1.5;exitX=0.508;exitY=0.004;exitDx=0;exitDy=0;entryX=0.344;entryY=0.999;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;" target="node2" value="jalur komunikasi">
+          <mxGeometry relative="1" y="-12" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="280" y="300" as="sourcePoint" />
+            <mxPoint x="400" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comm2" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.497;entryY=1.002;entryDx=0;entryDy=0;entryPerimeter=0;" target="node3" value="jalur komunikasi">
+          <mxGeometry relative="1" y="-12" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="720" y="300" as="sourcePoint" />
+            <mxPoint x="840" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
